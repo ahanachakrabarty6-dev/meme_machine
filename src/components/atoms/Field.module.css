@@ -1,0 +1,28 @@
+/* Shared by TextInput, TextArea, Select */
+.field {
+  width: 100%;
+  background: var(--bg-field);
+  color: var(--text-primary);
+  border: var(--border-thick) solid var(--border-strong);
+  border-radius: var(--radius-md);
+  font: 500 16px/1.4 var(--font-ui);
+  padding: 0 var(--space-16);
+  transition: box-shadow 120ms ease, border-color 120ms ease;
+}
+.field::placeholder { color: var(--text-muted); opacity: 0.8; }
+.field:focus { outline: none; border-color: var(--focus-ring); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus-ring) 30%, transparent); }
+.field:disabled { opacity: 0.55; cursor: not-allowed; }
+.error { border-color: var(--action-danger); }
+
+.md { min-height: 44px; }
+.lg { min-height: 56px; font-size: 18px; font-weight: 700; border-radius: var(--radius-lg); }
+
+.textarea { padding: var(--space-12) var(--space-16); resize: vertical; min-height: 64px; }
+
+.selectWrap { position: relative; }
+.select { appearance: none; min-height: 44px; padding-right: 40px; cursor: pointer; font-weight: 700; }
+.chevron {
+  position: absolute; right: 14px; top: 50%; width: 10px; height: 10px;
+  border-right: 3px solid var(--text-primary); border-bottom: 3px solid var(--text-primary);
+  transform: translateY(-70%) rotate(45deg); pointer-events: none;
+}

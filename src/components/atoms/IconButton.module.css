@@ -1,0 +1,16 @@
+.iconButton {
+  display: inline-grid;
+  place-items: center;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: var(--border-thick) solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+.iconButton:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--shadow-color); }
+.iconButton:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--shadow-color); }
+.md { width: 44px; height: 44px; }
+.sm { width: 32px; height: 32px; border-width: var(--border-thin); border-radius: var(--radius-sm); box-shadow: none; }
+.sm:hover, .sm:active { transform: none; box-shadow: none; }

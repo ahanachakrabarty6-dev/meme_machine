@@ -1,0 +1,19 @@
+.landing { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-48); align-items: center; }
+.landingNote { display: flex; flex-direction: column; gap: var(--space-16); }
+.steps { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--space-12); counter-reset: step; }
+.steps li {
+  counter-increment: step; display: flex; gap: var(--space-12); align-items: center;
+  font: 700 16px/1.4 var(--font-ui);
+}
+.steps li::before {
+  content: counter(step); flex: none; display: grid; place-items: center; width: 32px; height: 32px;
+  background: var(--ink); color: var(--yellow-500); border-radius: 50%; font: 400 16px/1 var(--font-display);
+}
+:global([data-theme="dark"]) .steps li::before { background: var(--yellow-500); color: var(--ink); }
+
+.results { display: flex; flex-direction: column; gap: var(--space-32); }
+.workbench { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(320px, 1fr); gap: var(--space-32); align-items: start; }
+
+@media (max-width: 860px) {
+  .landing, .workbench { grid-template-columns: 1fr; gap: var(--space-32); }
+}

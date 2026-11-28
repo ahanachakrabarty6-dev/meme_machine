@@ -1,0 +1,46 @@
+/* Generated from Figma Variables: Primitives + Color (Light) / Color Dark */
+:root {
+  /* Primitives */
+  --yellow-50: #FFF8CC; --yellow-300: #FFE45C; --yellow-500: #FFD400; --yellow-700: #C9A600;
+  --red-500: #FF3B30; --red-700: #D72C22;
+  --green-500: #2EC27E; --green-700: #1F9E5A;
+  --neutral-0: #FFFFFF; --neutral-100: #F4EFE4; --neutral-400: #A59C8A; --neutral-700: #3A352E;
+  --neutral-800: #211E1A; --neutral-900: #141210; --ink: #111111;
+
+  --space-0: 0; --space-4: 4px; --space-8: 8px; --space-12: 12px; --space-16: 16px; --space-20: 20px;
+  --space-24: 24px; --space-32: 32px; --space-48: 48px; --space-64: 64px;
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 14px; --radius-xl: 18px; --radius-pill: 999px;
+  --border-thin: 2px; --border-thick: 3px;
+
+  --font-display: 'Anton', Impact, 'Arial Narrow Bold', sans-serif;
+  --font-ui: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Semantic — Light */
+  --bg-canvas: var(--yellow-500);
+  --bg-surface: var(--neutral-0);
+  --bg-field: var(--neutral-0);
+  --text-primary: var(--ink);
+  --text-muted: #4A4310;
+  --border-strong: var(--ink);
+  --action-primary-bg: var(--ink);
+  --action-primary-fg: var(--yellow-500);
+  --action-danger: var(--red-500);
+  --focus-ring: var(--red-500);
+  --shadow-color: var(--ink);
+  --shadow-sm: 4px 4px 0 var(--shadow-color);
+  --shadow-lg: 8px 8px 0 var(--shadow-color);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-canvas: var(--neutral-900); --bg-surface: var(--neutral-800); --bg-field: #2A2621;
+    --text-primary: var(--neutral-100); --text-muted: var(--neutral-400); --border-strong: var(--neutral-700);
+    --shadow-color: #000; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg-canvas: var(--neutral-900); --bg-surface: var(--neutral-800); --bg-field: #2A2621;
+  --text-primary: var(--neutral-100); --text-muted: var(--neutral-400); --border-strong: var(--neutral-700);
+  --shadow-color: #000; color-scheme: dark;
+}
